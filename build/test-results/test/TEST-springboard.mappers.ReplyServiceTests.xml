@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="springboard.mappers.ReplyServiceTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-04T02:17:44" hostname="hawonMac" time="0.066">
+  <properties/>
+  <testcase name="testFindList()" classname="springboard.mappers.ReplyServiceTests" time="0.066"/>
+  <system-out><![CDATA[Loaded default TestExecutionListener class names from location [META-INF/spring.factories]: [org.springframework.test.context.web.ServletTestExecutionListener, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener, org.springframework.test.context.event.ApplicationEventsTestExecutionListener, org.springframework.test.context.support.DependencyInjectionTestExecutionListener, org.springframework.test.context.support.DirtiesContextTestExecutionListener, org.springframework.test.context.transaction.TransactionalTestExecutionListener, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener, org.springframework.test.context.event.EventPublishingTestExecutionListener]
+Using TestExecutionListeners: [org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener@5987e932, org.springframework.test.context.event.ApplicationEventsTestExecutionListener@1ad777f, org.springframework.test.context.support.DependencyInjectionTestExecutionListener@5bbbdd4b, org.springframework.test.context.support.DirtiesContextTestExecutionListener@438bad7c, org.springframework.test.context.transaction.TransactionalTestExecutionListener@25230246, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener@4fdf8f12, org.springframework.test.context.event.EventPublishingTestExecutionListener@4a8b5227]
+Driver class com.mysql.cj.jdbc.Driver found in Thread context class loader jdk.internal.loader.ClassLoaders$AppClassLoader@42110406
+HikariPool-1 - configuration:
+allowPoolSuspension.............false
+autoCommit......................true
+catalog.........................none
+connectionInitSql...............none
+connectionTestQuery.............none
+connectionTimeout...............30000
+dataSource......................none
+dataSourceClassName.............none
+dataSourceJNDI..................none
+dataSourceProperties............{password=<masked>}
+driverClassName................."com.mysql.cj.jdbc.Driver"
+exceptionOverrideClassName......none
+healthCheckProperties...........{}
+healthCheckRegistry.............none
+idleTimeout.....................600000
+initializationFailTimeout.......1
+isolateInternalQueries..........false
+jdbcUrl.........................jdbc:mysql://localhost:3306/sqldb?serverTimezone=Asia/Seoul
+keepaliveTime...................0
+leakDetectionThreshold..........0
+maxLifetime.....................1800000
+maximumPoolSize.................10
+metricRegistry..................none
+metricsTrackerFactory...........none
+minimumIdle.....................2
+password........................<masked>
+poolName........................"HikariPool-1"
+readOnly........................false
+registerMbeans..................false
+scheduledExecutor...............none
+schema..........................none
+threadFactory...................internal
+transactionIsolation............default
+username........................"root"
+validationTimeout...............5000
+HikariPool-1 - Starting...
+HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@58d6e55a
+HikariPool-1 - Start completed.
+HikariPool-1 - Before cleanup stats (total=1, active=0, idle=1, waiting=0)
+HikariPool-1 - After cleanup  stats (total=1, active=0, idle=1, waiting=0)
+HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@33954180
+HikariPool-1 - After adding stats (total=2, active=0, idle=2, waiting=0)
+==>  Preparing: SELECT * FROM reply WHERE bno = ? AND rno > 0 LIMIT ?, ?
+==> Parameters: 1525(Long), 0(Integer), 10(Integer)
+<==    Columns: rno, bno, replyText, replyer, regDate, updateDate
+<==        Row: 2, 1525, test reply..0, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 3, 1525, test reply..1, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 4, 1525, test reply..2, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 5, 1525, test reply..3, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 6, 1525, test reply..4, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 7, 1525, test reply..5, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 8, 1525, test reply..6, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 9, 1525, test reply..7, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 10, 1525, test reply..8, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==        Row: 11, 1525, test reply..9, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+<==      Total: 10
+-------------------------
+com.ssg.springboard.service.ReplyServiceImpl@6401188a
+List com.ssg.springboard.service.ReplyServiceImpl.findList(Criteria,Long)
+TIME: 56
+ReplyVO(rno=2, bno=1525, replyText=test reply..0, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=3, bno=1525, replyText=test reply..1, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=4, bno=1525, replyText=test reply..2, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=5, bno=1525, replyText=test reply..3, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=6, bno=1525, replyText=test reply..4, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=7, bno=1525, replyText=test reply..5, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=8, bno=1525, replyText=test reply..6, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=9, bno=1525, replyText=test reply..7, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=10, bno=1525, replyText=test reply..8, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=11, bno=1525, replyText=test reply..9, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

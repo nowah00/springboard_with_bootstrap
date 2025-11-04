@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - ReplyServiceTests</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>ReplyServiceTests</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/springboard.mappers.html">springboard.mappers</a> &gt; ReplyServiceTests</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.066s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">testFindList()</td>
+<td class="success">0.066s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>Loaded default TestExecutionListener class names from location [META-INF/spring.factories]: [org.springframework.test.context.web.ServletTestExecutionListener, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener, org.springframework.test.context.event.ApplicationEventsTestExecutionListener, org.springframework.test.context.support.DependencyInjectionTestExecutionListener, org.springframework.test.context.support.DirtiesContextTestExecutionListener, org.springframework.test.context.transaction.TransactionalTestExecutionListener, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener, org.springframework.test.context.event.EventPublishingTestExecutionListener]
+Using TestExecutionListeners: [org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener@5987e932, org.springframework.test.context.event.ApplicationEventsTestExecutionListener@1ad777f, org.springframework.test.context.support.DependencyInjectionTestExecutionListener@5bbbdd4b, org.springframework.test.context.support.DirtiesContextTestExecutionListener@438bad7c, org.springframework.test.context.transaction.TransactionalTestExecutionListener@25230246, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener@4fdf8f12, org.springframework.test.context.event.EventPublishingTestExecutionListener@4a8b5227]
+Driver class com.mysql.cj.jdbc.Driver found in Thread context class loader jdk.internal.loader.ClassLoaders$AppClassLoader@42110406
+HikariPool-1 - configuration:
+allowPoolSuspension.............false
+autoCommit......................true
+catalog.........................none
+connectionInitSql...............none
+connectionTestQuery.............none
+connectionTimeout...............30000
+dataSource......................none
+dataSourceClassName.............none
+dataSourceJNDI..................none
+dataSourceProperties............{password=&lt;masked&gt;}
+driverClassName.................&quot;com.mysql.cj.jdbc.Driver&quot;
+exceptionOverrideClassName......none
+healthCheckProperties...........{}
+healthCheckRegistry.............none
+idleTimeout.....................600000
+initializationFailTimeout.......1
+isolateInternalQueries..........false
+jdbcUrl.........................jdbc:mysql://localhost:3306/sqldb?serverTimezone=Asia/Seoul
+keepaliveTime...................0
+leakDetectionThreshold..........0
+maxLifetime.....................1800000
+maximumPoolSize.................10
+metricRegistry..................none
+metricsTrackerFactory...........none
+minimumIdle.....................2
+password........................&lt;masked&gt;
+poolName........................&quot;HikariPool-1&quot;
+readOnly........................false
+registerMbeans..................false
+scheduledExecutor...............none
+schema..........................none
+threadFactory...................internal
+transactionIsolation............default
+username........................&quot;root&quot;
+validationTimeout...............5000
+HikariPool-1 - Starting...
+HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@58d6e55a
+HikariPool-1 - Start completed.
+HikariPool-1 - Before cleanup stats (total=1, active=0, idle=1, waiting=0)
+HikariPool-1 - After cleanup  stats (total=1, active=0, idle=1, waiting=0)
+HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@33954180
+HikariPool-1 - After adding stats (total=2, active=0, idle=2, waiting=0)
+==&gt;  Preparing: SELECT * FROM reply WHERE bno = ? AND rno &gt; 0 LIMIT ?, ?
+==&gt; Parameters: 1525(Long), 0(Integer), 10(Integer)
+&lt;==    Columns: rno, bno, replyText, replyer, regDate, updateDate
+&lt;==        Row: 2, 1525, test reply..0, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 3, 1525, test reply..1, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 4, 1525, test reply..2, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 5, 1525, test reply..3, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 6, 1525, test reply..4, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 7, 1525, test reply..5, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 8, 1525, test reply..6, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 9, 1525, test reply..7, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 10, 1525, test reply..8, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==        Row: 11, 1525, test reply..9, khw, 2025-11-03 14:50:18, 2025-11-03 14:50:18
+&lt;==      Total: 10
+-------------------------
+com.ssg.springboard.service.ReplyServiceImpl@6401188a
+List com.ssg.springboard.service.ReplyServiceImpl.findList(Criteria,Long)
+TIME: 56
+ReplyVO(rno=2, bno=1525, replyText=test reply..0, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=3, bno=1525, replyText=test reply..1, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=4, bno=1525, replyText=test reply..2, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=5, bno=1525, replyText=test reply..3, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=6, bno=1525, replyText=test reply..4, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=7, bno=1525, replyText=test reply..5, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=8, bno=1525, replyText=test reply..6, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=9, bno=1525, replyText=test reply..7, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=10, bno=1525, replyText=test reply..8, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+ReplyVO(rno=11, bno=1525, replyText=test reply..9, replyer=khw, regDate=2025-11-03T14:50:18, updateDate=2025-11-03T14:50:18)
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.10</a> at 2025. 11. 4. 오전 11:17:44</p>
+</div>
+</div>
+</body>
+</html>
